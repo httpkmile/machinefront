@@ -12,7 +12,6 @@ A arquitetura foi desenhada buscando máxima eficiência no transporte e renderi
 * **HTML/JS + Vanilla CSS**: Front-end blindado sem bibliotecas pesadas. Utiliza o conceito de _Glassmorphism_ em modo escuro com design *Mobile-First*.
 
 ## 🔮 Futuro do Projeto (Roadmap)
-Apesar de já utilizarmos modelos e coordenadas para o mapeamento atual, eu **pretendo crescer substancialmente este projeto futuramente implementando muito mais usos da IA**. O foco das próximas atualizações será escalar a coleta (Machine Learning) para novas classes em cenários e iluminações variadas, construindo um cérebro inteligente cada vez maior e imersivo.
+Apesar de já utilizar modelos e coordenadas para o mapeamento atual, eu **pretendo crescer substancialmente este projeto futuramente implementando muito mais usos da IA**. O foco das próximas atualizações será escalar a coleta (Machine Learning) para novas classes em cenários e iluminações variadas.
 
-<br>
-*(Aplicativo construído como laboratório de Computer Vision focado em Web Front)*
+
